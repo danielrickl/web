@@ -9,8 +9,21 @@
     "contact": {
       "email": "info@oakline-joinery.example",
       "phone": "0113 496 0742",
-      "contact_source": "Contact page of their website; listed as a limited company in the footer"
+      "contact_source": "Contact page of their website; listed as a limited company in the footer",
+      "phone_source": "Contact page of their website"
     },
+    "entity_type": "company",
+    "allowed_channels": [
+      "email",
+      "call",
+      "letter"
+    ],
+    "decision_maker": "",
+    "phone_type": "landline",
+    "best_call_window": "Mon-Fri just after 8:00 or after 16:00",
+    "no_sales_calls": false,
+    "register_check": "pending (CTPS)",
+    "do_not_contact": false,
     "what_they_do": "Joinery workshop in Leeds making fitted kitchens, built-in wardrobes and staircases, working across West Yorkshire.",
     "issues": [
       "No HTTPS: the site loads only over http:// and browsers show 'Not secure'",
@@ -20,8 +33,19 @@
       "Footer says '© 2013'"
     ],
     "score": 5,
-    "verified_facts": ["services: fitted kitchens, built-in wardrobes, staircases", "service area: Leeds, Bradford, Wakefield, Harrogate", "opening hours: Mon-Fri 8:00-17:00, Sat by appointment", "phone and e-mail", "address: Unit 4, Example Works, Leeds"],
-    "unknown_data": ["prices", "customer reviews", "photos of their work", "years in business"]
+    "verified_facts": [
+      "services: fitted kitchens, built-in wardrobes, staircases",
+      "service area: Leeds, Bradford, Wakefield, Harrogate",
+      "opening hours: Mon-Fri 8:00-17:00, Sat by appointment",
+      "phone and e-mail",
+      "address: Unit 4, Example Works, Leeds"
+    ],
+    "unknown_data": [
+      "prices",
+      "customer reviews",
+      "photos of their work",
+      "years in business"
+    ]
   },
   {
     "slug": "hartley-carpentry-leeds",
@@ -33,8 +57,20 @@
     "contact": {
       "email": "",
       "phone": "0113 496 0915",
-      "contact_source": "Home page of their website"
+      "contact_source": "Home page of their website",
+      "phone_source": "Home page of their website"
     },
+    "entity_type": "sole_trader",
+    "allowed_channels": [
+      "call",
+      "letter"
+    ],
+    "decision_maker": "",
+    "phone_type": "landline",
+    "best_call_window": "unknown hours; try 7:30-8:30 or after 16:30",
+    "no_sales_calls": false,
+    "register_check": "pending (TPS)",
+    "do_not_contact": false,
     "what_they_do": "Sole trader carpenter in Leeds doing doors, skirting, flooring and small repairs.",
     "issues": [
       "Layout built with tables, not responsive",
@@ -42,7 +78,16 @@
       "No enquiry form or e-mail address"
     ],
     "score": 4,
-    "verified_facts": ["services: doors, skirting, flooring, repairs", "phone"],
-    "unknown_data": ["e-mail", "service area", "opening hours", "prices", "photos"]
+    "verified_facts": [
+      "services: doors, skirting, flooring, repairs",
+      "phone"
+    ],
+    "unknown_data": [
+      "e-mail",
+      "service area",
+      "opening hours",
+      "prices",
+      "photos"
+    ]
   }
 ]
